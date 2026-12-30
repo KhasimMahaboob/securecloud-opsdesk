@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # 🛡️ SecureCloud OpsDesk — Cloud Incident Management Platform
 
 SecureCloud OpsDesk is a production-ready incident management web application built with Python Flask and hosted on Amazon Web Services (AWS). It provides a secure, decoupled cloud architecture for logging system incidents, uploading log files, and monitoring compute metrics in real-time.
